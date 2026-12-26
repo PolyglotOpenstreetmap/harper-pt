@@ -1,0 +1,12 @@
+expr main (por causa que)
+
+let message "Write `porque`, or `por causa de` before a noun."
+let messagePt "Escreva `porque`, ou `por causa de` antes de um substantivo."
+let description "Corrects `por causa que` to `porque`."
+let descriptionPt "Corrige `por causa que` para `porque`."
+let kind "Usage"
+let becomes "porque"
+
+test "Faltou por causa que choveu." "Faltou porque choveu."
+allows "Faltou por causa da chuva."
+allows "Faltou porque choveu."

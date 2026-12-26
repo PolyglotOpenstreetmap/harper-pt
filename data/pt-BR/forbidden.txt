@@ -1,0 +1,24 @@
+# Brazilian Portuguese dictionary data for Harper.
+# Derived from VERO, Verificador Ortográfico Livre, as distributed in
+# LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries> (pt_BR).
+# Copyright (C) 2006 - 2013 Raimundo Santos Moura.
+# SPDX-License-Identifier: MPL-1.1 (full text: LICENSE-MPL-1.1; see NOTICE)
+# GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.
+# Source revision: 79195b0 (2026-11-24)
+Cm
+KG
+KGF
+KM
+Kg
+Kgf
+Km
+abulo
+ague
+aguem
+agues
+ar-condicionados
+criticos
+menas
+pára
+socio
+soto-por

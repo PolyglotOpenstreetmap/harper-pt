@@ -1,0 +1,12 @@
+expr main (no entretanto)
+
+let message "The phrase is `no entanto`; `entretanto` stands alone."
+let messagePt "A expressão é `no entanto`; `entretanto` usa-se sozinho."
+let description "Corrects `no entretanto` to `no entanto`."
+let descriptionPt "Corrige `no entretanto` para `no entanto`."
+let kind "Usage"
+let becomes "no entanto"
+
+test "Choveu; no entretanto, saímos." "Choveu; no entanto, saímos."
+allows "Choveu; entretanto, saímos."
+allows "Choveu; no entanto, saímos."

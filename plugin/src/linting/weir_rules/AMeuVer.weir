@@ -1,0 +1,12 @@
+expr main (ao meu ver)
+
+let message "The set phrase is `a meu ver`."
+let messagePt "A expressão é `a meu ver`."
+let description "Corrects `ao meu ver` to `a meu ver`."
+let descriptionPt "Corrige `ao meu ver` para `a meu ver`."
+let kind "Usage"
+let becomes "a meu ver"
+
+test "Isto, ao meu ver, está errado." "Isto, a meu ver, está errado."
+allows "A meu ver está errado."
+allows "Dei tudo ao meu irmão."

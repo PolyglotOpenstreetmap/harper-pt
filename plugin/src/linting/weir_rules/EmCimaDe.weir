@@ -1,0 +1,13 @@
+expr main <(encima [de, da, do, das, dos]), encima>
+
+let message "In the sense of ‘on top of’ write `em cima`."
+let messagePt "No sentido de ‘sobre’ escreve-se `em cima`."
+let description "Corrects `encima de` to `em cima de`."
+let descriptionPt "Corrige `encima de` para `em cima de`."
+let kind "Spelling"
+let becomes "em cima"
+
+test "Está encima da mesa." "Está em cima da mesa."
+test "Ficou encima do muro." "Ficou em cima do muro."
+allows "Está em cima da mesa."
+allows "Uma cruz encima a torre."

@@ -1,0 +1,7 @@
+upstream/
+__pycache__/
+*.pyc
+target/
+dist/
+pt_full.txt
+pt_br_full.txt

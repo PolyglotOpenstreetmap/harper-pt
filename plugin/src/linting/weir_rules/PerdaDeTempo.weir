@@ -1,0 +1,12 @@
+expr main (perca de tempo)
+
+let message "The noun is `perda`: `perda de tempo`."
+let messagePt "O substantivo é `perda`: `perda de tempo`."
+let description "Corrects `perca de tempo` to `perda de tempo`."
+let descriptionPt "Corrige `perca de tempo` para `perda de tempo`."
+let kind "WordChoice"
+let becomes "perda de tempo"
+
+test "Isso é perca de tempo." "Isso é perda de tempo."
+allows "Isso é perda de tempo."
+allows "Não perca tempo."

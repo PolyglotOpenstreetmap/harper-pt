@@ -1,0 +1,12 @@
+expr main [(a toa), (atoa)]
+
+let message "The set phrase is `à toa`, with an accent."
+let messagePt "A expressão é `à toa`, com crase."
+let description "Corrects `a toa` to `à toa`."
+let descriptionPt "Corrige `a toa` para `à toa`."
+let kind "Spelling"
+let becomes "à toa"
+
+test "Andava a toa pela rua." "Andava à toa pela rua."
+allows "Andava à toa pela rua."
+allows "Começou a chorar."

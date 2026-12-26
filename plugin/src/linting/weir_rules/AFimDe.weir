@@ -1,0 +1,12 @@
+expr main (afim de)
+
+let message "In the sense of ‘in order to’ write `a fim de`."
+let messagePt "No sentido de ‘para’ escreve-se `a fim de`."
+let description "Corrects `afim de` to `a fim de`."
+let descriptionPt "Corrige `afim de` para `a fim de`."
+let kind "Eggcorn"
+let becomes "a fim de"
+
+test "Saiu cedo afim de chegar a tempo." "Saiu cedo a fim de chegar a tempo."
+allows "Saiu a fim de chegar a tempo."
+allows "São palavras de sentido afim."

@@ -1,0 +1,12 @@
+expr main (as pressas)
+
+let message "The set phrase is `às pressas`, with an accent."
+let messagePt "A expressão é `às pressas`, com crase."
+let description "Corrects `as pressas` to `às pressas`."
+let descriptionPt "Corrige `as pressas` para `às pressas`."
+let kind "Spelling"
+let becomes "às pressas"
+
+test "Saiu as pressas de casa." "Saiu às pressas de casa."
+allows "Saiu às pressas de casa."
+allows "Tinha pressa."

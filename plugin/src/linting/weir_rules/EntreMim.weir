@@ -1,0 +1,12 @@
+expr main (entre eu e)
+
+let message "After a preposition it is `mim`: `entre mim e`."
+let messagePt "Depois de preposição usa-se `mim`: `entre mim e`."
+let description "Corrects `entre eu e` to `entre mim e`."
+let descriptionPt "Corrige `entre eu e` para `entre mim e`."
+let kind "Grammar"
+let becomes "entre mim e"
+
+test "Fica entre eu e você." "Fica entre mim e você."
+allows "Fica entre mim e você."
+allows "Entre eu entrar e sair passou uma hora."

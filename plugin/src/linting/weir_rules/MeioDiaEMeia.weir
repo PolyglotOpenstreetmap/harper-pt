@@ -1,0 +1,12 @@
+expr main [(meio dia e meio), (meio-dia e meio)]
+
+let message "It is half an hour past noon: `meio-dia e meia`."
+let messagePt "É meio-dia e meia hora: `meio-dia e meia`."
+let description "Corrects `meio-dia e meio` to `meio-dia e meia`."
+let descriptionPt "Corrige `meio-dia e meio` para `meio-dia e meia`."
+let kind "Agreement"
+let becomes "meio-dia e meia"
+
+test "Chego ao meio-dia e meio." "Chego ao meio-dia e meia."
+allows "Chego ao meio-dia e meia."
+allows "Durou um dia e meio."
