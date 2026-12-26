@@ -1,5 +1,5 @@
 {
- "#": ["European Portuguese dictionary data for Harper.", "Derived from the dictionary of Projecto Natura, Universidade do Minho, as distributed in", "LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries> (pt_PT).", "Copyright (C) 2006 - 2012 José João de Almeida, Rui Vilela, Alberto Simões.", "SPDX-License-Identifier: MPL-1.1 (full text: LICENSE-MPL-1.1; see NOTICE)", "GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.", "Source revision: 79195b0 (2026-11-24)"],
+ "#": ["European Portuguese dictionary data for Harper.", "Derived from the dictionary of Projecto Natura, Universidade do Minho, as distributed in", "LibreOffice/dictionaries <https://github.com/LibreOffice/dictionaries> (pt_PT).", "Copyright (C) 2006 - 2012 José João de Almeida, Rui Vilela, Alberto Simões.", "SPDX-License-Identifier: MPL-1.1 (full text: LICENSE-MPL-1.1; see NOTICE)", "GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.", "Source revision: 1e848fb (2026-06-13)"],
  "affixes": {
   "A": {"kind": "prefix", "cross_product": true, "target": [], "base_metadata": {}, "replacements": [
    {"remove": "", "add": "anti", "condition": "[^hirs]"},
